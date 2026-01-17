@@ -1,0 +1,1 @@
+My new Git repository cloned by command line
